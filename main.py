@@ -17,3 +17,4 @@ shutil.copyfile(page, out / "index.html")
     "take gear (R/L/B), recover the relic (*), return to the gate (G).\n",
     encoding="utf-8")
 print("the mountain calls; index.html shipped")
+# Revised: seeded pass, gear gates, relic return.
